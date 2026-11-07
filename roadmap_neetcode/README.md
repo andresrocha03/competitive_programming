@@ -228,3 +228,8 @@ Notes: - We can use lambda function to declare a personalized comparator auto co
 - [Decode Ways](https://github.com/andresrocha03/competitive_programming/blob/main/roadmap_neetcode/dp/decode.py)
 
 - [Coin Change](https://github.com/andresrocha03/competitive_programming/blob/main/roadmap_neetcode/dp/coins.py)
+
+
+
+### Intervals
+- [Meeting Rooms II]()
