@@ -211,7 +211,7 @@ Notes: - We can use lambda function to declare a personalized comparator auto co
 
 - [Design Twitter](https://github.com/andresrocha03/competitive_programming/blob/main/roadmap_neetcode/heap/twitter.cpp)
 
-### Dynamic Programming
+### Dynamic Programming 1D
 
 - [Climbing Stairs](https://github.com/andresrocha03/competitive_programming/blob/main/roadmap_neetcode/dp/stairs.py)
 
@@ -229,7 +229,23 @@ Notes: - We can use lambda function to declare a personalized comparator auto co
 
 - [Coin Change](https://github.com/andresrocha03/competitive_programming/blob/main/roadmap_neetcode/dp/coins.py)
 
+- [Word Break]()
+
+- [Longest Increasing Subsequence]()
+
+- [Partition Equal Subset Sum]()
+
+### Dynamic Programming 2D
+
+- [Unique Paths]()
+
+- [Interleaving Strings]()
 
 
 ### Intervals
 - [Meeting Rooms II]()
+
+
+### Greedy
+- [Maximum Subarray]()
+- [Hand of Straights]()
