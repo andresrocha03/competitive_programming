@@ -229,25 +229,41 @@ Notes: - We can use lambda function to declare a personalized comparator auto co
 
 - [Coin Change](https://github.com/andresrocha03/competitive_programming/blob/main/roadmap_neetcode/dp/coins.py)
 
-- [Word Break]()
+- [Word Break](https://github.com/andresrocha03/competitive_programming/blob/main/roadmap_neetcode/dp1d/wordbreak.py)
 
-- [Longest Increasing Subsequence]()
+- [Longest Increasing Subsequence](https://github.com/andresrocha03/competitive_programming/blob/main/roadmap_neetcode/dp1d/longest.py)
 
-- [Partition Equal Subset Sum]()
+- [Partition Equal Subset Sum](https://github.com/andresrocha03/competitive_programming/blob/main/roadmap_neetcode/dp1d/subsetsum.py)
 
 ### Dynamic Programming 2D
 
-- [Unique Paths]()
+- [Unique Paths](https://github.com/andresrocha03/competitive_programming/blob/main/roadmap_neetcode/dp2d/unique_paths.py)
 
-- [Interleaving Strings]()
+- [Interleaving Strings](https://github.com/andresrocha03/competitive_programming/blob/main/roadmap_neetcode/dp2d/interleaving.py)
 
-- [Edit Distance]()
+- [Edit Distance](https://github.com/andresrocha03/competitive_programming/blob/main/roadmap_neetcode/dp2d/edit_distance.py)
+
+
+### Graphs
+
+- [Number of Islands](https://github.com/andresrocha03/competitive_programming/blob/main/roadmap_neetcode/graphs/numislands.py)
+
+- [Max Area of Island](https://github.com/andresrocha03/competitive_programming/blob/main/roadmap_neetcode/graphs/maxareaislands.py)
+
+- [Clone Graph](https://github.com/andresrocha03/competitive_programming/blob/main/roadmap_neetcode/graphs/clone_graph.py)
+
+### Advanced Graphs
+
+- [Network Delay Time]()
 
 
 ### Intervals
-- [Meeting Rooms II]()
+
+- [Meeting Rooms II](https://github.com/andresrocha03/competitive_programming/blob/main/roadmap_neetcode/intervals/meeting2.py)
 
 
 ### Greedy
-- [Maximum Subarray]()
+
+- [Maximum Subarray](https://github.com/andresrocha03/competitive_programming/blob/main/roadmap_neetcode/greedy/maxsubarray.py)
+
 - [Hand of Straights]()
