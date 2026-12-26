@@ -43,7 +43,8 @@ Python:
 - [MinStack](https://github.com/andresrocha03/competitive_programming/blob/main/roadmap_neetcode/stack/minstack.cpp)
 - [Reverse Polish](https://github.com/andresrocha03/competitive_programming/blob/main/roadmap_neetcode/stack/polish.cpp)
 - [Daily Temperatures](https://github.com/andresrocha03/competitive_programming/blob/main/roadmap_neetcode/stack/temperature.cpp)
-- [Car fleet](https://github.com/andresrocha03/competitive_programming/blob/main/roadmap_neetcode/stack/carfleet) -[Rect](https://github.com/andresrocha03/competitive_programming/blob/main/roadmap_neetcode/stack/rectangle.cpp)
+- [Car fleet](https://github.com/andresrocha03/competitive_programming/blob/main/roadmap_neetcode/stack/carfleet)
+- [Rect](https://github.com/andresrocha03/competitive_programming/blob/main/roadmap_neetcode/stack/rectangle.cpp)
 
 ### Two pointers
 
@@ -52,13 +53,9 @@ Notes:
     - Use isalnum() to check whether a char is alphanumeric or not;
 
 - [Palindrome](https://github.com/andresrocha03/competitive_programming/blob/main/roadmap_neetcode/two_pointers/palindrome)
-
 - [TwoSum](https://github.com/andresrocha03/competitive_programming/blob/main/roadmap_neetcode/two_pointers/twosum.cpp)
-
 - [3sum](https://github.com/andresrocha03/competitive_programming/blob/main/roadmap_neetcode/two_pointers/3sum.cpp)
-
 - [Container with most water](https://github.com/andresrocha03/competitive_programming/blob/main/roadmap_neetcode/two_pointers/container.cpp)
-
 - [Trapping Rain Water](https://github.com/andresrocha03/competitive_programming/blob/main/roadmap_neetcode/two_pointers/trapping_water.cpp)
 
 ### Binary Search
@@ -254,7 +251,7 @@ Notes: - We can use lambda function to declare a personalized comparator auto co
 
 ### Advanced Graphs
 
-- [Network Delay Time]()
+- [Network Delay Time](https://github.com/andresrocha03/competitive_programming/blob/main/roadmap_neetcode/advanced_graphs/network.py)
 
 
 ### Intervals
@@ -266,4 +263,4 @@ Notes: - We can use lambda function to declare a personalized comparator auto co
 
 - [Maximum Subarray](https://github.com/andresrocha03/competitive_programming/blob/main/roadmap_neetcode/greedy/maxsubarray.py)
 
-- [Hand of Straights]()
+- [Hand of Straights](https://github.com/andresrocha03/competitive_programming/blob/main/roadmap_neetcode/greedy/straights.py)
