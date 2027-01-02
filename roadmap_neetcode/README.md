@@ -249,6 +249,8 @@ Notes: - We can use lambda function to declare a personalized comparator auto co
 
 - [Clone Graph](https://github.com/andresrocha03/competitive_programming/blob/main/roadmap_neetcode/graphs/clone_graph.py)
 
+- [Islands and Treasures]()
+
 ### Advanced Graphs
 
 - [Network Delay Time](https://github.com/andresrocha03/competitive_programming/blob/main/roadmap_neetcode/advanced_graphs/network.py)
